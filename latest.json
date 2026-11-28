@@ -1,5 +1,5 @@
 {
-  "version": "3.0.3",
+  "version": "3.0.4",
   "url": "https://github.com/bhattaraisemant-prog/smart-attendance/releases/latest/download/Smart-Attendance-Setup.exe",
-  "notes": "School theme colours, in-app auto update, haircut/beard tolerant face matching, Nepal flag"
+  "notes": "Installer now trusts its own publisher certificate"
 }
